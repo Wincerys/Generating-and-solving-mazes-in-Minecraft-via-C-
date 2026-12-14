@@ -1,0 +1,33 @@
+name: Build
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # mcpp has no releases. This code uses the API from before getHeights()
+  # returned HeightMap (merged July 2024), so pin to mcpp main as of 2024-06-23.
+  MCPP_REF: f890864fb5b4808392a188dd07fde8794a2bb392
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install mcpp
+        run: |
+          git clone https://github.com/rozukke/mcpp.git /tmp/mcpp
+          git -C /tmp/mcpp checkout "$MCPP_REF"
+          cmake -S /tmp/mcpp -B /tmp/mcpp/build
+          sudo cmake --build /tmp/mcpp/build --target install -j
+          sudo ldconfig
+
+      # -Wall -Werror: any warning fails the build.
+      # The input/expout tests need a live Minecraft server, so CI only compiles.
+      - name: Build
+        run: make -j
