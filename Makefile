@@ -1,12 +1,28 @@
-.default: all
+CXX      ?= g++
+CXXFLAGS ?= -Wall -Werror -std=c++17 -g -O
+LDLIBS   := -lmcpp
+
+SRCS := Maze.cpp Agent.cpp Menu.cpp Vect2D.cpp mazeRunner.cpp
+OBJS := $(SRCS:.cpp=.o)
+DEPS := $(OBJS:.o=.d)
+
+.PHONY: all clean test
 
 all: mazeRunner
 
-clean:
-	rm -f mazeRunner *.o
+mazeRunner: $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $@ $^ $(LDLIBS)
 
-mazeRunner: Maze.o Agent.o Menu.o Vect2D.o mazeRunner.o
-	g++ -Wall -Werror -std=c++17 -g -O -o $@ $^ -lmcpp
-
+# -MMD -MP writes a .d file per object so header changes trigger rebuilds
 %.o: %.cpp
-	g++ -Wall -Werror -std=c++17 -g -O -c $^
+	$(CXX) $(CXXFLAGS) -MMD -MP -c $< -o $@
+
+# Needs a running Spigot server with the ELCI plugin (see README)
+test: mazeRunner
+	./run_tests.sh
+
+clean:
+	rm -f mazeRunner $(OBJS) $(DEPS)
+	rm -rf Tests/out
+
+-include $(DEPS)

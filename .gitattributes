@@ -1,0 +1,3 @@
+# Keep Unix line endings: these run on Linux/macOS/WSL
+*.sh text eol=lf
+Makefile text eol=lf
