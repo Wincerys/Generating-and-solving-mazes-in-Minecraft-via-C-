@@ -42,10 +42,10 @@ void printSolveMazeMenu(void){
 void printTeamInfo(void){
     std::cout << std::endl;
     std::cout << "Team members:" << std::endl;
-    std::cout << "\t [1] Thomas Zooeff (s3721123@student.rmit.edu.au)" << std::endl;
-    std::cout << "\t [2] Jatanjeet Singh (s4007591@student.rmit.edu.au)" << std::endl;
-    std::cout << "\t [3] Sukhman Singh Rai (s4008880@student.rmit.edu.au)" << std::endl;
-    std::cout << "\t [4] Dhruv Kathuria (s3993592@student.rmit.edu.au)" << std::endl;
+    std::cout << "\t [1] Thomas Zooeff" << std::endl;
+    std::cout << "\t [2] Jatanjeet Singh" << std::endl;
+    std::cout << "\t [3] Sukhman Singh Rai" << std::endl;
+    std::cout << "\t [4] Dhruv Kathuria" << std::endl;
     std::cout << std::endl;
 }
 
