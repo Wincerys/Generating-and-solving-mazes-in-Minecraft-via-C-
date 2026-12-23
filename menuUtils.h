@@ -12,7 +12,7 @@ void printMainMenu(void){
     std::cout << "1) Generate Maze" << std::endl;
     std::cout << "2) Build Maze in MineCraft" << std::endl;
     std::cout << "3) Solve Maze" << std::endl;
-    std::cout << "4) Show Team Information" << std::endl;
+    std::cout << "4) About" << std::endl;
     std::cout << "5) Exit" << std::endl;
     std::cout << std::endl;
     std::cout << "Enter Menu item to continue: " << std::endl;
@@ -39,13 +39,11 @@ void printSolveMazeMenu(void){
 }
 
 
-void printTeamInfo(void){
+void printAbout(void){
     std::cout << std::endl;
-    std::cout << "Team members:" << std::endl;
-    std::cout << "\t [1] Thomas Zooeff" << std::endl;
-    std::cout << "\t [2] Jatanjeet Singh" << std::endl;
-    std::cout << "\t [3] Sukhman Singh Rai" << std::endl;
-    std::cout << "\t [4] Dhruv Kathuria" << std::endl;
+    std::cout << "Minecraft Maze Runner" << std::endl;
+    std::cout << "Generates mazes, builds them in a live Minecraft world and solves them." << std::endl;
+    std::cout << "Built as a university team project (team of 4)." << std::endl;
     std::cout << std::endl;
 }
 

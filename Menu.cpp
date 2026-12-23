@@ -48,7 +48,7 @@ void Menu::MainMenu() {
         } else if(selection == '3') {
             SolveMenu();
         } else if(selection == '4') {
-            printTeamInfo();
+            printAbout();
         } else if(selection == '5') {
             if(maze) {
                 maze->Clean();

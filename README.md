@@ -1,21 +1,10 @@
 # Minecraft Maze Runner (C++)
 
-> ⚠️ **ACADEMIC INTEGRITY NOTICE**  
-> This is a **team university project** completed for **RMIT University - COSC2084: Programming Studio 2**.  
-> **DO NOT COPY OR REUSE THIS CODE FOR ACADEMIC SUBMISSIONS.**  
-> This repository is public for **employment portfolio purposes only**.
+> Built as a university team project (team of 4) and shared as a portfolio piece.
 
 [![Build](https://github.com/Wincerys/Generating-and-solving-mazes-in-Minecraft-via-C-/actions/workflows/build.yml/badge.svg)](https://github.com/Wincerys/Generating-and-solving-mazes-in-Minecraft-via-C-/actions/workflows/build.yml)
 
 A terminal C++17 program that generates mazes, builds them block by block in a live Minecraft world, and solves them, either with the player walking through or with an agent that marks the route. It talks to Minecraft through the [mcpp](https://github.com/rozukke/mcpp) library.
-
----
-
-## 🎓 Project Information
-
-**Course:** COSC2084 - Programming Studio 2  
-**Institution:** RMIT University  
-**Project Type:** Group Assignment (Team of 4)
 
 ---
 
@@ -35,24 +24,12 @@ A terminal C++17 program that generates mazes, builds them block by block in a l
 
 ## 👨‍💻 My Contributions (Jatanjeet Singh)
 
-- Flattening the terrain before building
-- Building the maze in Minecraft
-- Player placement for manual solving
-- The "show escape route" wall-follower solver
+- Flattening the terrain before building (with a teammate)
+- Building the maze in Minecraft (with a teammate)
+- Player placement for manual solving (with a teammate)
+- The "show escape route" wall-follower solver (shared across the team)
 
-### Team task allocation
-
-| Task | Contributors |
-|---|---|
-| Menu navigation | tz-rmit |
-| Reading the maze from the terminal, maze data structure | tz-rmit |
-| Flattening the terrain | tz-rmit, Jatanjeet |
-| Building the maze in Minecraft | tz-rmit, Jatanjeet |
-| Player placement (manual solve) | tz-rmit, Jatanjeet |
-| Random maze generation (recursive backtracking) | tz-rmit, sukhmans100 |
-| Show path to exit (wall follower) | Dhruv-Kathuria, tz-rmit, Jatanjeet, sukhmans100 |
-| Undo world modifications (clean-up) | tz-rmit |
-| Enhancement 2: shortest path | tz-rmit |
+Teammates built the menu, reading the maze from the terminal and its data structure, random maze generation, the world clean-up and the shortest-path enhancement.
 
 ---
 

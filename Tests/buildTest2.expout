@@ -5,7 +5,7 @@ Welcome to MineCraft MazeRunner!
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 
@@ -23,7 +23,7 @@ Enter the length and width of maze:
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 
@@ -32,7 +32,7 @@ Enter Menu item to continue:
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 

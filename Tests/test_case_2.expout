@@ -5,7 +5,7 @@ Welcome to MineCraft MazeRunner!
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 
@@ -16,7 +16,7 @@ Please Generate a maze before Building it.
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 
@@ -49,7 +49,7 @@ xxx.x
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue: 

@@ -5,13 +5,11 @@ Welcome to MineCraft MazeRunner!
 1) Generate Maze
 2) Build Maze in MineCraft
 3) Solve Maze
-4) Show Team Information
+4) About
 5) Exit
 
 Enter Menu item to continue:
 
-Team members:
-          [1] Thomas Zooeff
-          [2] Jatanjeet Singh
-          [3] Sukhman Singh Rai
-          [4] Dhruv Kathuria
+Minecraft Maze Runner
+Generates mazes, builds them in a live Minecraft world and solves them.
+Built as a university team project (team of 4).
